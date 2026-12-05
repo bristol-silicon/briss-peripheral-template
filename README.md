@@ -1,8 +1,14 @@
-![](../../workflows/test/badge.svg)
+<p align="center"><img src="https://raw.githubusercontent.com/bristol-silicon/.github/main/assets/social-briss-peripheral-template.svg" alt="BriSS peripheral template" width="100%"></p>
 
 # <Peripheral name>
 
+[![tests](../../actions/workflows/test.yaml/badge.svg)](../../actions/workflows/test.yaml) ![Team](https://img.shields.io/badge/team-YOUR%20TEAM-lightgrey?style=flat-square) ![status](https://img.shields.io/badge/status-writing%20spec-lightgrey?style=flat-square) [![docs](https://img.shields.io/badge/docs-briss--docs-5CC8FF?style=flat-square)](https://bristol-silicon.github.io/briss-docs/)
+
 **Team:** <AND / OR / XOR / NAND / NOR / NOT> · **Sub-group:** <name> · **Owners:** <two names>
+
+**Progress:** 📝 Spec (Fri 29 Jan) → v0.1 (Fri 12 Feb) → v0.2 (Fri 5 Mar) → v1.0 design freeze (Fri 26 Mar)
+
+<!-- Owners: when you reach a milestone, change the "status" badge above, e.g. status-v0.1-blue, status-v0.2-blue, status-v1.0-brightgreen -->
 
 Part of the **Bristol Silicon Society (BriSS)** RISC-V games chip: TinyQV plus our own peripherals, taped out on the Tiny Tapeout GF180 shuttle.
 
