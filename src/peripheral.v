@@ -9,7 +9,7 @@
 // For example tqvp_yourname_spi for an SPI peripheral.
 // Then edit tt_wrapper.v line 41 and change tqvp_example to your chosen module name.
 module tqvp_example (
-    input         clk,          // Clock - the TinyQV project clock is normally set to 64MHz.
+    input         clk,          // Clock - BriSS runs at 24 MHz (one tick = ~41.7 ns).
     input         rst_n,        // Reset_n - low to reset.
 
     input  [7:0]  ui_in,        // The input PMOD, always available.  Note that ui_in[7] is normally used for UART RX.
@@ -30,6 +30,14 @@ module tqvp_example (
 
     output        user_interrupt  // Dedicated interrupt request for this peripheral
 );
+
+    // =====================================================================
+    // EXAMPLE CODE: a small working demo, so the tests pass on day one.
+    // When you start your own design, DELETE everything from here down to
+    // (but not including) `endmodule`, then write your design in its place.
+    // What it does, line by line:
+    // https://bristol-silicon.github.io/briss-docs/example-walkthrough.html
+    // =====================================================================
 
     // Implement a 32-bit read/write register at address 0
     reg [31:0] example_data;
