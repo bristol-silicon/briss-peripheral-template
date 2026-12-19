@@ -23,7 +23,7 @@ Delete this section once the rest is filled in.
 |---|---|
 | **Team / sub-group** | e.g. NOR / Gamepad reader |
 | **Owners** (2 names) | |
-| **Type** | Full peripheral (≤ 2 tiles) or byte peripheral (≤ 1 tile) |
+| **Type** | Full or byte (decided by OR, see system-spec.md) |
 | **Slot number** | Given by OR |
 | **Size budget** | Given by OR, in cells |
 | **Status** | Draft / Approved / Frozen |
